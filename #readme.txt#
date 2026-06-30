@@ -1,0 +1,4 @@
+//install juliaup.
+//then run
+
+juliaup config manifestversiondetect true
